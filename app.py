@@ -29,7 +29,6 @@ chocolates = [
         "price": 12226.49
     }
 ]
-]
 
 @app.route('/chocolates', methods=['GET'])
 def get_chocolates():
